@@ -7,7 +7,8 @@ An interactive frontend web platform engineered to deliver cognitive learning fr
 
 ## Team and Contributors
 * **Anjana Kannan** (@anjanakannan5) 
-* **Vishwajith G S** (@VishwajithGS) 
+* **Vishwajith G S** (@VishwajithGS)
+* **Mirudhulaa** (@Mirudhulaa2006)
 
 ---
 
